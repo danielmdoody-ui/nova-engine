@@ -1,0 +1,8 @@
+{
+  "name": "Nova Engine | The Next-Gen Game Engine",
+  "description": "The authoritative design specification for Nova Engine - a high-performance, ECS-native game engine combining Unity's ease of use with Unreal's technical ceiling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
