@@ -44,7 +44,7 @@ git init
 git add .
 git commit -m "Initial site commit"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git remote add origin https://github.com/danielmdoody-ui/nova-engine.git
 git push -u origin main
 ```
 
